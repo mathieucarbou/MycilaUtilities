@@ -410,7 +410,7 @@ namespace Mycila {
 
         if (_icMode == IntegralCorrectionMode::CLAMP) {
           // prevent integral windup by clamping the integral term within the output limits
-          _iTerm = _lastOutput - _pTerm - _dTerm;
+          _iTerm = _lastOutput - _pTerm - _dTerm - _feed;
         }
 
         // calculate statistics
